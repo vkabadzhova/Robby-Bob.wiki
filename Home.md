@@ -3,7 +3,8 @@ Welcome to the Robby Bob wiki!
 
 Shortcuts
 ----------------
-
+* [Build](https://github.com/vkabadzhova/Robby-Bob/wiki/Build)
+* [За онези, които разбират този текст](https://github.com/vkabadzhova/Robby-Bob/wiki/За-онези,-които-разбират-този-текст)
 
 [![Robby Bob image](https://i.postimg.cc/k4dtDpPq/IMG-20210414-201603.jpg)](https://i.postimg.cc/k4dtDpPq/IMG-20210414-201603.jpg)
 
